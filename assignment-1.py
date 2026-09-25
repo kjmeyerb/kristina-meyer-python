@@ -1,34 +1,53 @@
-bill = float(input("What was the bill amount? $"))
-desired_total= float(input("How much would you like the total to be?"))
-tip_rate = float(input("What tip percentage? "))
-people_paying = float(input("How many people are splitting the check?"))
+# Section 1: Variables and Types
 
-tip_amount = bill * (tip_rate / 100)
-total = bill + tip_amount
-tip_percent = tip_rate
-total_per_person= total / people_paying
+name = "Paz"
+age = 1
+height = 1.3
+is_student = False
 
-if total > desired_total:
-  tip_or_total = input("Your total is greater than your desired total."
-        " Would you rather determine the tip by your desired total?")
+print(name, type(name))
+print(age, type(age))
+print(height, type(height))
+print(is_student, type(is_student))
 
-  if tip_or_total == "yes".lower():
-    print(f"Your new tip rate is {((desired_total - bill) / bill *100):.2f}%.")
-    new_rate = input("Would you like to proceed with this tip rate?")
-    if new_rate == "yes".lower():
-        tip_amount = desired_total - bill
-        tip_percent = (tip_amount / bill) * 100
-        total = desired_total
-        total_per_person = desired_total / people_paying
-      
-  print("====================================")
-  print("           TIP CALCULATOR           ")
-  print("====================================")
-  print(f"Bill:              ${bill:.2f}")
-  print(f"Tip Rate:          {tip_percent:.2f}%")
-  print(f"Tip:               ${tip_amount:.2f}")
-  print(f"Total:             ${total:.2f}")
-  print(f"Total per Person:  ${total_per_person:.2f}")
-  print("====================================")
+# Section 2: User Input and Math
 
-  
+name = input("What is your name?")
+age = 2026 - int(input("What year were you born?"))
+
+print(f"Hello {name.capitalize()}! You are approximately {age} years old.")
+
+# Section 3
+
+dog_toy_price = float(input("How much does the dog toy cost?"))
+quantity = float(input("How many will you buy?"))
+total_cost = dog_toy_price * quantity
+print(f"${total_cost:.2f}")
+
+# Section 4
+
+print("===========================")
+print("        RECEIPT            ")
+print("===========================")
+print("Item:         Dog Toy")
+print(f"Price:        ${dog_toy_price:.2f}")
+print(f"Quantity:     {int(quantity)}")
+print("---------------------------")
+print(f"Total:        ${total_cost:.2f}")
+print("===========================")
+
+# Section 5
+
+name = input("What is your name?").title()
+hometown = input("In what town were you born?").title()
+hobby = input("What is your favorite hobby?").title()
+fun_fact = input("What is a fun fact about you?").capitalize()
+age = 2026 - int(input("What year were you born?"))
+
+print("╔══════════════════════════════╗")
+print(f"        PROFILE: {name}")
+print("╚══════════════════════════════╝")
+print(f"Hometown:      {hometown}")
+print(f"Hobby:         {hobby}")
+print(f"Fun Fact:      {fun_fact}")
+print(f"Age:           {age}")
